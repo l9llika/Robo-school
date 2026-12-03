@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ROBO SCHOOL — курсы робототехники для педагогов</title>
+  <meta name="description" content="Курсы повышения квалификации по робототехнике для педагогов начальной школы">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <a class="logo" href="#hero">ROBO.SCHOOL</a>
+    <nav class="header__nav">
+      <a href="#about">О школе</a>
+      <a href="#trainers">Тренеры</a>
+      <a href="#pricing">Стоимость</a>
+    </nav>
+    <a class="header__phone" href="tel:+78000001122">+7 800 000 11 22</a>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="container hero__inner">
+        <div class="hero__ring" aria-hidden="true"></div>
+        <div class="hero__content">
+          <h1 class="hero__title">ROBO SCHOOL</h1>
+          <p class="hero__text">Курсы повышения квалификации по робототехнике для педагогов начальной школы</p>
+          <a class="btn btn--red hero__btn" href="#signup">Записаться на курс</a>
+        </div>
+        <img class="hero__img" src="img/hero.webp" alt="Педагог по робототехнике" width="1025" height="1820">
+      </div>
+    </section>
+
+    <!-- О школе / статистика -->
+    <section class="about" id="about">
+      <div class="container">
+        <p class="about__text"><strong>Robo School</strong> — учреждение для формирования кадрового педагогического резерва в сфере робототехники и программирования</p>
+        <ul class="about__stats">
+          <li class="about__stat">
+            <span class="about__num">10</span>
+            <span class="about__label">УМК по различным направлениям по робототехнике</span>
+          </li>
+          <li class="about__stat">
+            <span class="about__num">20</span>
+            <span class="about__label">Школ, в которых запущена робототехника</span>
+          </li>
+          <li class="about__stat">
+            <span class="about__num">100</span>
+            <span class="about__label">Педагогов прошедших курсы повышения квалификации</span>
+          </li>
+          <li class="about__stat">
+            <span class="about__num">10 000</span>
+            <span class="about__label">Обученных детей на базе собственных центров</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Что вы получите после курса -->
+    <section class="benefits">
+      <div class="container">
+        <h2 class="section-title">Что вы получите после курса</h2>
+        <ul class="benefits__list">
+          <li class="benefits__item">
+            <h3 class="benefits__name">Удостоверение</h3>
+            <p class="benefits__text">Дающее право преподавать робототехнику для детей 6-12 лет в образовательных учреждениях</p>
+          </li>
+          <li class="benefits__item">
+            <h3 class="benefits__name">Знания</h3>
+            <p class="benefits__text">По основам разработки учебно-методических комплексов по робототехнике и программированию</p>
+          </li>
+          <li class="benefits__item">
+            <h3 class="benefits__name">Практику
+              <span class="tooltip">
+                <span class="tooltip__icon">i</span>
+                <span class="tooltip__text">При наличии свободных мест</span>
+              </span>
+            </h3>
+            <p class="benefits__text">Возможность пройти практику по преподаванию робототехники на базе R:ED LAB (в оффлайн или онлайн формате)</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Тренеры -->
+    <section class="trainers" id="trainers">
+      <div class="container">
+        <h2 class="section-title">Профессиональные тренеры</h2>
+      </div>
+      <div class="trainers__viewport">
+        <ul class="trainers__track">
+          <li class="trainer-card">
+            <img class="trainer-card__photo" src="img/trainer-1.jpg" alt="Ирина Лайм" width="720" height="1080">
+            <h3 class="trainer-card__name">Ирина Лайм</h3>
+            <p class="trainer-card__role">преподаватель по робототехнике</p>
+            <button class="trainer-card__more" type="button" data-trainer="0">Подробнее</button>
+          </li>
+          <li class="trainer-card">
+            <img class="trainer-card__photo" src="img/trainer-2.jpg" alt="Марина Орлова" width="720" height="906">
+            <h3 class="trainer-card__name">Марина Орлова</h3>
+            <p class="trainer-card__role">преподаватель по робототехнике</p>
+            <button class="trainer-card__more" type="button" data-trainer="1">Подробнее</button>
+          </li>
+          <li class="trainer-card">
+            <img class="trainer-card__photo" src="img/trainer-3.jpg" alt="Максим Петров" width="720" height="1080">
+            <h3 class="trainer-card__name">Максим Петров</h3>
+            <p class="trainer-card__role">преподаватель по программированию</p>
+            <button class="trainer-card__more" type="button" data-trainer="2">Подробнее</button>
+          </li>
+          <li class="trainer-card">
+            <img class="trainer-card__photo" src="img/trainer-4.jpg" alt="Константин Назаров" width="720" height="1216">
+            <h3 class="trainer-card__name">Константин Назаров</h3>
+            <p class="trainer-card__role">преподаватель по робототехнике</p>
+            <button class="trainer-card__more" type="button" data-trainer="3">Подробнее</button>
+          </li>
+          <li class="trainer-card">
+            <img class="trainer-card__photo" src="img/trainer-5.jpg" alt="Анастасия Смирнова" width="720" height="1079">
+            <h3 class="trainer-card__name">Анастасия Смирнова</h3>
+            <p class="trainer-card__role">преподаватель по программированию</p>
+            <button class="trainer-card__more" type="button" data-trainer="4">Подробнее</button>
+          </li>
+        </ul>
+      </div>
+      <div class="trainers__controls">
+        <div class="trainers__progress"><span class="trainers__progress-bar"></span></div>
+        <div class="trainers__arrows">
+          <button class="trainers__arrow trainers__arrow--prev" type="button" aria-label="Предыдущие тренеры">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="trainers__arrow trainers__arrow--next" type="button" aria-label="Следующие тренеры">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Пакеты -->
+    <section class="pricing" id="pricing">
+      <div class="container">
+        <h2 class="section-title">Выберите нужный пакет</h2>
+        <ul class="pricing__list">
+          <li class="price-card price-card--featured">
+            <h3 class="price-card__name">— PRO —</h3>
+            <p class="price-card__price">20.000 ₽</p>
+            <p class="price-card__desc">УМК по робототехнике и программированию</p>
+            <a class="btn btn--red price-card__btn" href="#signup">Оставить заявку</a>
+          </li>
+          <li class="price-card">
+            <h3 class="price-card__name">— ROBO —</h3>
+            <p class="price-card__price">15.000 ₽</p>
+            <p class="price-card__desc">УМК по робототехнике</p>
+            <a class="btn btn--red price-card__btn" href="#signup">Оставить заявку</a>
+          </li>
+          <li class="price-card">
+            <h3 class="price-card__name">— PROG —</h3>
+            <p class="price-card__price">10.000 ₽</p>
+            <p class="price-card__desc">УМК по программированию</p>
+            <a class="btn btn--red price-card__btn" href="#signup">Оставить заявку</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Форма записи -->
+    <section class="signup" id="signup">
+      <div class="container signup__inner">
+        <div class="signup__text">
+          <h2 class="signup__title">Запишитесь на курс со скидкой 10%</h2>
+          <p class="signup__note">Акция действительна до 10 марта 2022 года</p>
+        </div>
+        <form class="signup__form" id="signup-form" novalidate>
+          <input class="signup__input" type="text" name="name" placeholder="Имя" autocomplete="name" required>
+          <input class="signup__input" type="tel" name="phone" placeholder="Телефон" autocomplete="tel" required>
+          <input class="signup__input" type="email" name="email" placeholder="E-mail" autocomplete="email" required>
+          <button class="btn btn--dark signup__submit" type="submit">Оформить заявку</button>
+          <p class="signup__success" hidden>Спасибо! Ваша заявка отправлена.</p>
+        </form>
+      </div>
+      <div class="signup__pattern" aria-hidden="true">%&nbsp;&nbsp;%&nbsp;&nbsp;%&nbsp;&nbsp;%&nbsp;&nbsp;%&nbsp;&nbsp;%&nbsp;&nbsp;%&nbsp;&nbsp;%&nbsp;&nbsp;%&nbsp;&nbsp;%&nbsp;&nbsp;%&nbsp;&nbsp;%</div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer__left">
+      <a class="logo" href="#hero">ROBO.SCHOOL</a>
+      <p class="footer__copy">© ROBO.SCHOOL</p>
+    </div>
+    <a class="footer__phone" href="tel:+78000001122">+7 800 000 11 22</a>
+  </footer>
+
+  <!-- Модальное окно тренера -->
+  <div class="modal" id="trainer-modal" aria-hidden="true">
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modal-name">
+      <button class="modal__close" type="button" data-modal-close>Закрыть</button>
+      <div class="modal__head">
+        <img class="modal__photo" src="" alt="" width="150" height="215">
+        <div class="modal__info">
+          <h3 class="modal__name" id="modal-name"></h3>
+          <p class="modal__role"></p>
+          <div class="modal__social">
+            <a href="#" aria-label="Facebook" onclick="return false">
+              <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg>
+            </a>
+            <a href="#" aria-label="Instagram" onclick="return false">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="modal__tabs">
+        <button class="modal__tab is-active" type="button" data-tab="education">Образование</button>
+        <button class="modal__tab" type="button" data-tab="experience">Опыт работы</button>
+        <button class="modal__tab" type="button" data-tab="awards" disabled>Награды</button>
+      </div>
+      <div class="modal__body">
+        <div class="modal__panel is-active" data-panel="education"></div>
+        <div class="modal__panel" data-panel="experience"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
